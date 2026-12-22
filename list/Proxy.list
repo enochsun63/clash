@@ -364,6 +364,8 @@ DOMAIN-SUFFIX,onatla.org
 DOMAIN-SUFFIX,12180.net
 DOMAIN-SUFFIX,audiodrop.app
 DOMAIN-SUFFIX,flzt.one
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,registry.ollama.ai
 
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
