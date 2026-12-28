@@ -367,6 +367,24 @@ DOMAIN-SUFFIX,flzt.one
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,registry.ollama.ai
 
+DOMAIN-SUFFIX, huangguo.me
+DOMAIN-SUFFIX, huangguo21.com
+DOMAIN-SUFFIX, huangguo25.com
+DOMAIN-SUFFIX, huangguo26.com
+DOMAIN-SUFFIX, huangguo27.com
+DOMAIN-SUFFIX, huangguo28.com
+DOMAIN-SUFFIX, huangguo29.com
+DOMAIN-SUFFIX, huangguoai.com
+DOMAIN-SUFFIX, huangguoai.pages.dev
+DOMAIN-SUFFIX, huangguoai.store
+DOMAIN-SUFFIX, huangguoai.fit
+DOMAIN-SUFFIX, huangguochat.com
+DOMAIN-SUFFIX, huangguoac.com
+DOMAIN-SUFFIX, huangguoac.net
+DOMAIN-SUFFIX, xovufj.com
+DOMAIN-SUFFIX, cxvwyp.com
+DOMAIN-SUFFIX, zvbucj.com
+
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
 IP-CIDR,1.1.1.1/32,no-resolve
